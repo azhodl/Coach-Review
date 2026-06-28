@@ -1,0 +1,214 @@
+{
+  "checks": [
+    {
+      "name": "openclaw_gateway",
+      "ok": true,
+      "type": "endpoint",
+      "url": "http://127.0.0.1:18789/health"
+    },
+    {
+      "name": "s128_qwen3_coder",
+      "ok": true,
+      "type": "endpoint",
+      "url": "http://[REDACTED_PRIVATE_IP]:8017/v1/models"
+    },
+    {
+      "name": "s128_mtplx27",
+      "ok": true,
+      "type": "endpoint",
+      "url": "http://[REDACTED_PRIVATE_IP]:8027/v1/models"
+    },
+    {
+      "name": "s36_qwen14_proxy",
+      "ok": true,
+      "type": "endpoint",
+      "url": "http://127.0.0.1:8038/v1/models"
+    },
+    {
+      "name": "superhal_git_status",
+      "output": "cts/openclaw-memory-v2/control-plane/canary-results/shadow-trace-f0a8f6aea5ef461a.json\n?? projects/openclaw-memory-v2/control-plane/canary-results/shadow-trace-f1338cc3bbad44f5.json\n?? projects/openclaw-memory-v2/control-plane/canary-results/shadow-trace-f156c6b964d145c8.json\n?? projects/openclaw-memory-v2/control-plane/canary-results/shadow-trace-f15ae6d44a1c43c1.json\n?? projects/openclaw-memory-v2/control-plane/canary-results/shadow-trace-f5c2fd9a41ee4185.json\n?? projects/openclaw-memory-v2/scripts/memory_v2_live_turn_injection.py\n?? projects/openclaw-memory-v2/tests/test_memory_v2_live_turn_injection.py\n?? projects/openclaw-memory-v2/work-packages/results/codex-memory-v2-review-20260618T192722Z.md\n?? projects/openclaw-memory-v2/work-packages/results/codex-memory-v2-review-20260618T232600Z.md\n?? projects/openclaw-memory-v2/work-packages/results/codex-memory-v2-review-20260619T031643Z.md\n?? projects/openclaw-memory-v2/work-packages/results/codex-memory-v2-review-20260619T072526Z.md\n??",
+      "type": "git"
+    }
+  ],
+  "durableWrites": false,
+  "finding_count": 12,
+  "findings": [
+    {
+      "detail": {
+        "last_run_at": "2026-06-27T05:00:48.282169-07:00",
+        "script": "bumblebee_security_scan.sh"
+      },
+      "key": "cron_error:Bumblebee Security Scanner",
+      "severity": "medium",
+      "summary": "Cron job last status error: Bumblebee Security Scanner"
+    },
+    {
+      "detail": {
+        "last_run_at": "2026-06-26T23:50:49.469419-07:00",
+        "script": "daily_token_usage_audit.py"
+      },
+      "key": "cron_error:Daily Token Usage Audit",
+      "severity": "medium",
+      "summary": "Cron job last status error: Daily Token Usage Audit"
+    },
+    {
+      "detail": {
+        "count_tail": 90,
+        "mtime": "2026-06-27T23:58:34.236833+00:00",
+        "path": "[LOCAL_HOME]/.hermes/logs/gateway.log",
+        "tail": [
+          "Traceback (most recent call last):",
+          "WARNING agent.tool_executor: Tool terminal returned error (0.12s): {\"output\": \"VERIFY_SCRIPT /var/folders/_q/dhrnf0451gjf53pqdxts6b300000z9/T/hermes-verify-jdvvjzi6.py\\nCLEANED_UP /var/folders/_q/dhrnf0451gjf53pqdxts6b300000z9/T/hermes-verify-jdvvjzi6.py\\nTraceback (",
+          "WARNING agent.tool_executor: Tool terminal returned error (0.56s): {\"output\": \"remote: invalid credentials\\nfatal: Authentication failed for 'https://github.com/AZHODL/SuperHal.git/'\", \"exit_code\": 128, \"error\": null}",
+          "WARNING agent.tool_executor: Tool terminal returned error (0.61s): {\"output\": \"remote: Write access to repository not granted.\\nfatal: unable to access 'https://github.com/AZHODL/SuperHal.git/': The requested URL returned error: 403\", \"exit_code\": 128, \"error\": null}",
+          "WARNING agent.tool_executor: Tool terminal returned error (0.68s): {\"output\": \"remote: Write access to repository not granted.\\nfatal: unable to access 'https://github.com/AZHODL/SuperHal.git/': The requested URL returned error: 403\", \"exit_code\": 128, \"error\": null}"
+        ]
+      },
+      "key": "log:[LOCAL_HOME]/.hermes/logs/gateway.log",
+      "severity": "medium",
+      "summary": "Recent error terms in active log"
+    },
+    {
+      "detail": {
+        "count_tail": 17,
+        "mtime": "2026-06-27T23:58:34.685193+00:00",
+        "path": "[LOCAL_HOME]/.hermes/logs/s128-qwen3-coder-watchdog.log",
+        "tail": [
+          "curl: (28) Operation timed out after 6137 milliseconds with 0 bytes received",
+          "curl: (28) Operation timed out after 6149 milliseconds with 0 bytes received",
+          "curl: (28) Operation timed out after 90144 milliseconds with 0 bytes received",
+          "curl: (28) Operation timed out after 6135 milliseconds with 0 bytes received",
+          "curl: (28) Operation timed out after 6095 milliseconds with 0 bytes received"
+        ]
+      },
+      "key": "log:[LOCAL_HOME]/.hermes/logs/s128-qwen3-coder-watchdog.log",
+      "severity": "medium",
+      "summary": "Recent error terms in active log"
+    },
+    {
+      "detail": {
+        "count_tail": 6,
+        "mtime": "2026-06-27T23:57:34.948354+00:00",
+        "path": "[LOCAL_HOME]/.hermes/logs/s128-mtplx27-watchdog.log",
+        "tail": [
+          "curl: (28) Operation timed out after 75065 milliseconds with 0 bytes received",
+          "ssh: connect to host [REDACTED_PRIVATE_IP] port 22: Operation timed out",
+          "curl: (28) Operation timed out after 75073 milliseconds with 0 bytes received",
+          "curl: (28) Operation timed out after 75072 milliseconds with 0 bytes received",
+          "curl: (28) Operation timed out after 75144 milliseconds with 0 bytes received"
+        ]
+      },
+      "key": "log:[LOCAL_HOME]/.hermes/logs/s128-mtplx27-watchdog.log",
+      "severity": "medium",
+      "summary": "Recent error terms in active log"
+    },
+    {
+      "detail": {
+        "count_tail": 1,
+        "mtime": "2026-06-27T23:57:34.219396+00:00",
+        "path": "[LOCAL_HOME]/.hermes/logs/s128-resource-pressure-watchdog.log",
+        "tail": [
+          "ssh: connect to host [REDACTED_PRIVATE_IP] port 22: Operation timed out"
+        ]
+      },
+      "key": "log:[LOCAL_HOME]/.hermes/logs/s128-resource-pressure-watchdog.log",
+      "severity": "medium",
+      "summary": "Recent error terms in active log"
+    },
+    {
+      "detail": {
+        "count_tail": 87,
+        "mtime": "2026-06-27T02:16:15.926494+00:00",
+        "path": "[LOCAL_HOME]/.hermes/logs/gateway.error.log",
+        "tail": [
+          "WARNING agent.tool_executor: Tool terminal returned error (8.60s): {\"output\": \"Traceback (most recent call last):\\n  File \\\"<stdin>\\\", line 4, in <module>\\n  File \\\"[LOCAL_HOME]/.local/share/uv/python/cpython-3.11.15-macos-aarch64-none/lib/python3.11/json/__init__.py\\\"",
+          "WARNING agent.tool_executor: Tool terminal returned error (0.18s): {\"output\": \"hal projects/openclaw-memory-v2/control-plane/canary-results/mcg-pack-hal-coach-cron-20260626T230412Z.json sections= 6 warnings= 4 mode= read_only liveInjection= None\\nTraceback (most rece",
+          "WARNING agent.tool_executor: Tool terminal returned error (0.15s): {\"output\": \"Traceback (most recent call last):\\n  File \\\"<stdin>\\\", line 1, in <module>\\nModuleNotFoundError: No module named 'bs4'\", \"exit_code\": 1, \"error\": null}",
+          "WARNING agent.tool_executor: Tool terminal returned error (0.12s): {\"output\": \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 1, in <module>\\nFileNotFoundError: [Errno 2] No such file or directory: 'scripts/autowiki_cleanup_manager.py.inventory.json'\",",
+          "WARNING agent.tool_executor: Tool terminal returned error (0.11s): {\"output\": \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 1, in <module>\\nFileNotFoundError: [Errno 2] No such file or directory: 'scripts/autowiki_node_audit.py.output.json'\", \"exit_c"
+        ]
+      },
+      "key": "log:[LOCAL_HOME]/.hermes/logs/gateway.error.log",
+      "severity": "medium",
+      "summary": "Recent error terms in active log"
+    },
+    {
+      "detail": {
+        "count_tail": 6,
+        "mtime": "2026-06-27T02:16:57.817652+00:00",
+        "path": "[LOCAL_HOME]/.hermes/logs/gateway-exit-diag.log",
+        "tail": [
+          "e/uv/python/cpython-3.11.15-macos-aarch64-none/lib/python3.11/asyncio/events.py\\\", line 84, in _run\\n    self._context.run(self._callback, *self._args)\\n  File \\\"[LOCAL_HOME]/.hermes/hermes-agent/gateway/run.py\\\", line 17182, in start_gateway\\n    raise SystemExit(runner.exit_code)\\nSystemExit: 75\\n\"}",
+          "e/uv/python/cpython-3.11.15-macos-aarch64-none/lib/python3.11/asyncio/events.py\\\", line 84, in _run\\n    self._context.run(self._callback, *self._args)\\n  File \\\"[LOCAL_HOME]/.hermes/hermes-agent/gateway/run.py\\\", line 17182, in start_gateway\\n    raise SystemExit(runner.exit_code)\\nSystemExit: 75\\n\"}",
+          "e/uv/python/cpython-3.11.15-macos-aarch64-none/lib/python3.11/asyncio/events.py\\\", line 84, in _run\\n    self._context.run(self._callback, *self._args)\\n  File \\\"[LOCAL_HOME]/.hermes/hermes-agent/gateway/run.py\\\", line 17182, in start_gateway\\n    raise SystemExit(runner.exit_code)\\nSystemExit: 75\\n\"}",
+          "e/uv/python/cpython-3.11.15-macos-aarch64-none/lib/python3.11/asyncio/events.py\\\", line 84, in _run\\n    self._context.run(self._callback, *self._args)\\n  File \\\"[LOCAL_HOME]/.hermes/hermes-agent/gateway/run.py\\\", line 17182, in start_gateway\\n    raise SystemExit(runner.exit_code)\\nSystemExit: 75\\n\"}",
+          "y\\\", line 84, in _run\\n    self._context.run(self._callback, *self._args)\\n  File \\\"[LOCAL_HOME]/.hermes/hermes-agent/gateway/run.py\\\", line 17182, in start_gateway\\n    # adapter's extract_media() can find and deliver the files exactly once.\\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\nSystemExit: 75\\n\"}"
+        ]
+      },
+      "key": "log:[LOCAL_HOME]/.hermes/logs/gateway-exit-diag.log",
+      "severity": "medium",
+      "summary": "Recent error terms in active log"
+    },
+    {
+      "detail": {
+        "count_tail": 102,
+        "mtime": "2026-06-27T23:58:34.236824+00:00",
+        "path": "[LOCAL_HOME]/.hermes/logs/errors.log",
+        "tail": [
+          "Traceback (most recent call last):",
+          "NING [cron_314f9e04e95b_20260627_125255] agent.tool_executor: Tool terminal returned error (0.12s): {\"output\": \"VERIFY_SCRIPT /var/folders/_q/dhrnf0451gjf53pqdxts6b300000z9/T/hermes-verify-jdvvjzi6.py\\nCLEANED_UP /var/folders/_q/dhrnf0451gjf53pqdxts6b300000z9/T/hermes-verify-jdvvjzi6.py\\nTraceback (",
+          "2026-06-27 14:10:25,988 WARNING [cron_d017e822e7d4_20260627_140005] agent.tool_executor: Tool terminal returned error (0.56s): {\"output\": \"remote: invalid credentials\\nfatal: Authentication failed for 'https://github.com/AZHODL/SuperHal.git/'\", \"exit_code\": 128, \"error\": null}",
+          "NING [cron_d017e822e7d4_20260627_140005] agent.tool_executor: Tool terminal returned error (0.61s): {\"output\": \"remote: Write access to repository not granted.\\nfatal: unable to access 'https://github.com/AZHODL/SuperHal.git/': The requested URL returned error: 403\", \"exit_code\": 128, \"error\": null}",
+          "NING [cron_d017e822e7d4_20260627_140005] agent.tool_executor: Tool terminal returned error (0.68s): {\"output\": \"remote: Write access to repository not granted.\\nfatal: unable to access 'https://github.com/AZHODL/SuperHal.git/': The requested URL returned error: 403\", \"exit_code\": 128, \"error\": null}"
+        ]
+      },
+      "key": "log:[LOCAL_HOME]/.hermes/logs/errors.log",
+      "severity": "high",
+      "summary": "Recent error terms in active log"
+    },
+    {
+      "detail": {
+        "count_tail": 5,
+        "mtime": "2026-06-27T23:51:12.529563+00:00",
+        "path": "[LOCAL_HOME]/.openclaw/logs/gateway.log",
+        "tail": [
+          "2026-06-26T16:42:51.861-07:00 [gateway] draining 0 active task(s) and 1 active embedded run(s) before restart with timeout 0ms",
+          "2026-06-27T15:30:24.366-07:00 [reload] config change detected; evaluating reload (models.providers.studio128-ornith5.timeoutSeconds)",
+          "2026-06-27T15:30:24.448-07:00 [reload] config hot reload applied (models.providers.studio128-ornith5.timeoutSeconds)",
+          "2026-06-27T15:31:03.333-07:00 [reload] config change detected; evaluating reload (agents.defaults.timeoutSeconds)",
+          "2026-06-27T15:34:01.124-07:00 ORNITH_TIMEOUT_CANARY_OK"
+        ]
+      },
+      "key": "log:[LOCAL_HOME]/.openclaw/logs/gateway.log",
+      "severity": "medium",
+      "summary": "Recent error terms in active log"
+    },
+    {
+      "detail": {
+        "count_tail": 16,
+        "mtime": "2026-06-27T23:48:58.544877+00:00",
+        "path": "[LOCAL_HOME]/.openclaw/logs/gateway.err.log",
+        "tail": [
+          "[telegram] fetch fallback: DNS-resolved IP unreachable; trying alternative Telegram API IP (codes=UND_ERR_CONNECT_TIMEOUT)",
+          "[telegram] fetch fallback: DNS-resolved IP unreachable; trying alternative Telegram API IP (codes=UND_ERR_CONNECT_TIMEOUT)",
+          "2026-06-27T15:30:09.074-07:00 [reload] config reload skipped (invalid config): agents.list.0: Unrecognized key: \"timeoutSeconds\"",
+          "2026-06-27T16:48:58.542-07:00 [agent/embedded] auto-compaction failed for studio128-ornith5/default_model: no real conversation messages",
+          "2026-06-27T16:48:58.543-07:00 Auto-compaction failed (Context overflow: estimated context size exceeds safe threshold during tool loop.). Preserving existing session mapping for agent:main:main."
+        ]
+      },
+      "key": "log:[LOCAL_HOME]/.openclaw/logs/gateway.err.log",
+      "severity": "high",
+      "summary": "Recent error terms in active log"
+    },
+    {
+      "detail": {
+        "status": "cts/openclaw-memory-v2/control-plane/canary-results/shadow-trace-f0a8f6aea5ef461a.json\n?? projects/openclaw-memory-v2/control-plane/canary-results/shadow-trace-f1338cc3bbad44f5.json\n?? projects/openclaw-memory-v2/control-plane/canary-results/shadow-trace-f156c6b964d145c8.json\n?? projects/openclaw-memory-v2/control-plane/canary-results/shadow-trace-f15ae6d44a1c43c1.json\n?? projects/openclaw-memory-v2/control-plane/canary-results/shadow-trace-f5c2fd9a41ee4185.json\n?? projects/openclaw-memory-v2/scripts/memory_v2_live_turn_injection.py\n?? projects/openclaw-memory-v2/tests/test_memory_v2_live_turn_injection.py\n?? projects/openclaw-memory-v2/work-packages/results/codex-memory-v2-review-20260618T192722Z.md\n?? projects/openclaw-memory-v2/work-packages/results/codex-memory-v2-review-20260618T232600Z.md\n?? projects/openclaw-memory-v2/work-packages/results/codex-memory-v2-review-20260619T031643Z.md\n?? projects/openclaw-memory-v2/work-packages/results/codex-memory-v2-review-20260619T072526Z.md\n?? projects/openclaw-memory-v2/work-packages/results/codex-memory-v2-review-20260619T111934Z.md\n?? projects/openclaw-memory-v2/work-packages/results/codex-memory-v2-review-20260619T152013Z.md\n?? project"
+      },
+      "key": "superhal:not_on_main",
+      "severity": "medium",
+      "summary": "Canonical SuperHal checkout is not on main"
+    }
+  ],
+  "generated_at": "2026-06-28T00:00:34.481679+00:00",
+  "sideEffects": false
+}

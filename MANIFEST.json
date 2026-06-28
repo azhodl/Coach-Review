@@ -1,0 +1,93 @@
+{
+  "generated_at": "2026-06-27T18:54:56-07:00",
+  "files": [
+    {
+      "dest": "core/coach-root/AGENTS.md",
+      "source": "[LOCAL_HOME]/ai/agents/coach/root/AGENTS.md",
+      "included": true,
+      "source_bytes": 5316,
+      "redacted_bytes": 5370,
+      "sha256_redacted": "d4908c10ccb5e47b43ed2079f09bf62fae8c741403436e6e78ba9d0d6f32d3fa"
+    },
+    {
+      "dest": "core/coach-root/FRONTDOOR.md",
+      "source": "[LOCAL_HOME]/ai/agents/coach/root/FRONTDOOR.md",
+      "included": true,
+      "source_bytes": 459,
+      "redacted_bytes": 461,
+      "sha256_redacted": "5b8c6ebddb7f3aba68dbdd36fe30eeb04cb5e546b9c21ca3e5d021067ab0264b"
+    },
+    {
+      "dest": "core/coach-root/README.md",
+      "source": "[LOCAL_HOME]/ai/agents/coach/root/README.md",
+      "included": true,
+      "source_bytes": 8862,
+      "redacted_bytes": 8868,
+      "sha256_redacted": "9757069ceca13b7ce5cf49f5ea3be9f595d99e993822e9c579f8356e42d743f8"
+    },
+    {
+      "dest": "core/coach-memory/MEMORY.md",
+      "source": "[LOCAL_HOME]/ai/agents/coach/memory/MEMORY.md",
+      "included": true,
+      "source_bytes": 920,
+      "redacted_bytes": 924,
+      "sha256_redacted": "5d244c32623f5a7ac80812e550881559d87feca0bb4fa9c93e3bb6f6f57758db"
+    },
+    {
+      "dest": "core/coach-memory/state.md",
+      "source": "[LOCAL_HOME]/ai/agents/coach/memory/state.md",
+      "included": true,
+      "source_bytes": 8822,
+      "redacted_bytes": 8822,
+      "sha256_redacted": "f4c0cac063b68d62a810747fdc23372d4714c65ae07fb29b38f577790e1fd7bb"
+    },
+    {
+      "dest": "core/hermes-memory/COACH_MEMORY_REDACTED.md",
+      "source": "[LOCAL_HOME]/.hermes/memories/MEMORY.md",
+      "included": true,
+      "source_bytes": 1682,
+      "redacted_bytes": 1686,
+      "sha256_redacted": "69183f18b0a246c473609250f12478a0082e82aa0d3aca4c017f35c517b656ac"
+    },
+    {
+      "dest": "core/hermes-memory/USER_PROFILE_REDACTED.md",
+      "source": "[LOCAL_HOME]/.hermes/memories/USER.md",
+      "included": true,
+      "source_bytes": 1368,
+      "redacted_bytes": 1368,
+      "sha256_redacted": "406165a8fd4228269f1de2f786ba6179c3b79b99b3a2449a8e34af5633cf0630"
+    },
+    {
+      "dest": "system/openclaw-workspace-AGENTS_REDACTED.md",
+      "source": "[LOCAL_HOME]/.openclaw/workspace/AGENTS.md",
+      "included": true,
+      "source_bytes": 20462,
+      "redacted_bytes": 20526,
+      "sha256_redacted": "038fb3a7a7a51d9bbb861e78ebde12aa2a3787dddff383b9f7c3f96f29efabda"
+    },
+    {
+      "dest": "reports/coach-memory-v2-runtime-reconciliation-objectives-20260627_REDACTED.md",
+      "source": "[LOCAL_HOME]/.openclaw/workspace/reports/coach-memory-v2-runtime-reconciliation-objectives-20260627.md",
+      "included": true,
+      "source_bytes": 5931,
+      "redacted_bytes": 5935,
+      "sha256_redacted": "5a0f26224fca38318f68036978a1b983b00de4f111f4ad8ff657691921898114"
+    },
+    {
+      "dest": "reports/coach-memory-audit-autowiki-candidate-20260627_REDACTED.md",
+      "source": "[LOCAL_HOME]/.openclaw/workspace/memory/inbox/coach/durable/coach-memory-audit-2026-06-27.md",
+      "included": true,
+      "source_bytes": 4523,
+      "redacted_bytes": 4527,
+      "sha256_redacted": "2acbbf396908bd8ab6b0195bfd3106e4920e658bf80a1b45f94afe7880ea3318"
+    },
+    {
+      "dest": "reports/latest-coherence-watchdog_REDACTED.json",
+      "source": "[LOCAL_HOME]/.openclaw/workspace/reports/coherence/coherence-watchdog-20260628T000034Z.json",
+      "included": true,
+      "source_bytes": 14886,
+      "redacted_bytes": 14958,
+      "sha256_redacted": "b8202b69b4f2bfd47cda261f2fc4de540f1921d83e4e2939c625b01e9cf44d84"
+    }
+  ]
+}
